@@ -1,18 +1,23 @@
 # Add up a few expenses
 
-Paste a few expense notes into Claude and ask for an Excel file. You get a table you can edit, with a total that updates when you change an amount.
+Ask Claude to turn three lines of expense notes into an Excel file. You'll get a table you can edit, with a total that updates when you change an amount.
 
-[Download the sample Excel file](example.xlsx?raw=true) · [Open the request to copy](try-this.txt)
+- [Download the sample Excel file](example.xlsx?raw=true)
+- [Open the request to copy](try-this.txt)
 
 ## What you need
 
-Use **Claude.ai** with file creation enabled. Sonnet 5.5 and Opus 5.5 are model options if your plan offers them. This example uses Claude's built-in **xlsx Skill**, which helps it make spreadsheet files. You don't need to install a separate Skill.
+Open [Claude.ai](https://claude.ai) in your browser, and use Excel to open the file you download. Sonnet 5.5 and Opus 5.5 are model options if your plan offers them.
+
+This uses Anthropic's built-in xlsx Skill, which helps Claude make Excel files. A Skill is a set of instructions for a task. You don't need to install this one yourself.
 
 ## Try it
 
-1. In Claude, open **Settings → Capabilities** and turn on **Create and edit files**. Some accounts show the older name, **Code execution and file creation**.
-2. Start a new chat. Copy the text below, including the three expenses, and send it.
-3. Download the Excel file Claude gives you. Open it and check the amounts.
+1. In Claude, open Settings, then Capabilities. Check that Create and edit files is on. Some accounts call it Code execution and file creation.
+2. Start a new chat. Copy and send the whole request below, including the three expenses.
+3. When Claude gives you an Excel file, download it and open it in Excel.
+
+On Team or Enterprise accounts, an organization owner may need to enable file creation.
 
 ```text
 Make an Excel file from these expenses in USD.
@@ -24,11 +29,15 @@ Lunch 12.00
 Bus 2.75
 ```
 
-The total should be **$19.25**. Change Lunch from **12.00** to **15.00**; the total should become **$22.25**. If it stays the same, ask Claude to use a formula for the total.
+## Check the total
 
-Use made-up expenses for your first try. Leave out private payment or account details.
+The total should be $19.25. Change the Lunch amount from 12.00 to 15.00. The total should become $22.25.
 
-The download is a worked example with sample data, not a recorded Claude run. Your file may look different. The example's total formula was checked, including the change above.
+A formula is a calculation saved in a spreadsheet cell. It lets the total update when you change an amount. If the total stays the same, ask Claude: "Please use an Excel formula for the total so it updates when I change an amount."
+
+Use the made-up expenses above for your first try. Leave out private payment or account details.
+
+The sample file was made for this guide, and its total formula was checked, including the change above. It isn't from a recorded Claude chat. Your file may look different.
 
 ## Sources
 
