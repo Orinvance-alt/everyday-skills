@@ -1,0 +1,1 @@
+Our new note template has three sections: tasks, owners, and due dates.
