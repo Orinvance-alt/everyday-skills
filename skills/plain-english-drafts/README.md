@@ -2,21 +2,21 @@
 
 Use Humanizer to make a short draft sound less like an ad. Then compare it with the original to check that the facts stayed the same.
 
-Humanizer is an editing Skill by blader. A Skill is a saved set of instructions for an AI assistant. You add this one to Codex; it isn't built in by OpenAI. This guide uses version 3.1.0, released on September 28, 2026.
+Humanizer is an editing Skill by blader. A Skill is a saved set of instructions for an AI assistant. You add this one to Codex. It isn't built in by OpenAI. This guide uses version 3.1.0, released on September 28, 2026.
 
 ## What you need
 
 Use Codex on your computer, with Skills available and access to a model through your account. You don't need to write code for this example.
 
-Humanizer 3.1.0 does not name a required model or minimum model version. That does not mean every model gives the same edit. This lesson covers Codex; the author's other client instructions are linked below but were not tested here.
+Humanizer 3.1.0 does not name a required model or minimum model version. That does not mean every model gives the same edit. This lesson covers Codex. The author's other client instructions are linked below but weren't tested here.
 
-The Skill is MIT-licensed. Your Codex plan allowance or API billing still applies; installing it does not give you extra model access. See the [current OpenAI pricing and access conditions](https://learn.chatgpt.com/docs/pricing).
+The Skill is MIT-licensed. Your Codex plan allowance or API billing still applies. Installing it doesn't give you extra model access. See the [current OpenAI pricing and access conditions](https://learn.chatgpt.com/docs/pricing).
 
 ## Add the Skill once
 
 If Humanizer 3.1.0 is already available in your Skills list, skip this step.
 
-In Codex, paste this request and review its installation details before proceeding:
+In Codex, paste this request and review the installation details
 
 ```text
 $skill-installer Install Humanizer from https://github.com/blader/humanizer/tree/v3.1.0. Keep version 3.1.0 and use humanizer as the skill name.
@@ -26,13 +26,13 @@ The link above points to version 3.1.0. In a new message, ask Codex to confirm t
 
 ## Try a small draft
 
-Open [the copyable request](try-this.txt), paste it into a Codex message, and send it. The `$humanizer` at the start names the Skill; it is not a command to run in a terminal. The request asks it to keep the facts.
+Open [the copyable request](try-this.txt), paste it into a Codex message, and send it. The `$humanizer` at the start names the Skill. It isn't a command to run in a terminal. The request asks it to keep the facts.
 
-The practice draft is fictional:
+This is a fictional draft
 
 > We're excited to share our new note template! It's not just a template; it's a whole new way to stay organized. It has three sections: tasks, owners, and due dates.
 
-After editing:
+After editing
 
 > Our new note template has three sections: tasks, owners, and due dates.
 
@@ -50,10 +50,10 @@ You still need to check that your claims are true. Humanizer edits wording and d
 
 ## Sources
 
-Checked December 1, 2026:
+Checked December 1, 2026
 
 - [Humanizer 3.1.0 release](https://github.com/blader/humanizer/releases/tag/v3.1.0)
 - [Author's versioned README](https://github.com/blader/humanizer/blob/v3.1.0/README.md)
 - [Humanizer 3.1.0 instructions](https://github.com/blader/humanizer/blob/v3.1.0/SKILL.md)
-- [OpenAI: build and use Skills](https://learn.chatgpt.com/docs/build-skills)
-- [OpenAI: pricing and access](https://learn.chatgpt.com/docs/pricing)
+- [OpenAI Skills setup](https://learn.chatgpt.com/docs/build-skills)
+- [OpenAI pricing and access](https://learn.chatgpt.com/docs/pricing)
