@@ -1,0 +1,9 @@
+Try these without looking at the answer key. Ask the tutor to give you one problem at a time and wait for your reasoning.
+
+1. An item costs $50. It is reduced by 20%, then by another 10%. What is the final price? Say which price you used for the second discount.
+
+2. An item costs $80. It is reduced by 25%, then by another 20%. What is the final price?
+
+3. A $100 price falls by 20%, then the reduced price rises by 20%. Does it return to $100? Work out the final price.
+
+Explain why the percentage has to be applied to the current price each time.
