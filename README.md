@@ -6,5 +6,7 @@ Small AI tasks with steps and files you can try
   Ask Claude to turn three lines of notes into a spreadsheet
 - [Make a draft less like an ad](skills/plain-english-drafts/)  
   Edit a short draft with Humanizer 3.1.0 and check that the facts stay the same
+- [Learn how discounts work with socratic-tutor](skills/learn-with-ai/)  
+  Use Jane Street's Skill for one-question-at-a-time practice
 
 I share these examples on [X](https://x.com/OrinVance)
