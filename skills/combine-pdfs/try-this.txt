@@ -1,0 +1,7 @@
+Combine the uploaded PDFs in this order:
+1. trip-plan.pdf
+2. packing-list.pdf
+
+Keep every page in its original order and layout. Don't rewrite the text or add a cover page.
+
+Call the result weekend-pack.pdf. Tell me how many pages each input has and how many pages are in the result.
