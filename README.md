@@ -8,5 +8,7 @@ Small AI tasks with steps and files you can try
   Edit a short draft with Humanizer 3.1.0 and check that the facts stay the same
 - [Learn how discounts work with socratic-tutor](skills/learn-with-ai/)  
   Use Jane Street's Skill for one-question-at-a-time practice
+- [Combine two PDFs with Claude](skills/combine-pdfs/)  
+  Put a trip plan and a packing list in one file, then check the pages
 
 I share these examples on [X](https://x.com/OrinVance)
