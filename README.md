@@ -11,4 +11,7 @@ Small AI tasks with steps and files you can try
 - [Combine two PDFs with Claude](skills/combine-pdfs/)  
   Put a trip plan and a packing list in one file, then check the pages
 
+- [Turn notes into a Word checklist](skills/notes-to-word/)  
+  Keep the original tasks and timing, including dates you have not set
+
 I share these examples on [X](https://x.com/OrinVance)
