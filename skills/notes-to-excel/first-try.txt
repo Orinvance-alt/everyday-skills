@@ -1,0 +1,7 @@
+Make a downloadable Excel (.xlsx) file from these made-up expenses in USD.
+Put the item names and amounts in separate columns.
+Add a total with a formula so it updates when I change an amount.
+
+Coffee 4.50
+Lunch 12.00
+Bus 2.75

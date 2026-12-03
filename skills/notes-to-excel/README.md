@@ -2,6 +2,8 @@
 
 Ask Claude to turn three lines of expense notes into an Excel file. You'll get a table you can edit, with a total that updates when you change an amount.
 
+New to Claude Skills? [Make your first Excel file without writing code](first-skill.md)
+
 - [Download the sample Excel file](example.xlsx?raw=true)
 - [Open the request to copy](try-this.txt)
 
