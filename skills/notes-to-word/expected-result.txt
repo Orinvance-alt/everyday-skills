@@ -1,0 +1,22 @@
+Expected example from the made-up notes
+
+Done: empty
+Task: Buy coffee filters
+When: Saturday
+
+Done: empty
+Task: Water the plants
+When: Sunday morning
+
+Done: empty
+Task: Return the library book
+When: Not set
+
+Done: empty
+Task: Check the bike tires
+When: before the next ride
+
+There should be four tasks. No calendar dates were supplied.
+Open the Word file you receive and type an x in one Done cell to check that you can edit it.
+
+This is a reference example made for the guide, not a recorded Claude result.

@@ -1,0 +1,10 @@
+Make a downloadable Word (.docx) checklist from these made-up notes.
+Use a table with Done, Task, and When columns. Leave Done cells empty so I can type an x when I finish a task.
+Keep each task and its timing as written. If no timing is given, write Not set in When.
+Do not add tasks or invent dates.
+
+Notes
+Buy coffee filters - Saturday
+Water the plants - Sunday morning
+Return the library book
+Check the bike tires - before the next ride
