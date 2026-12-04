@@ -1,0 +1,18 @@
+Make a downloadable PowerPoint (.pptx) from these fictional event notes.
+Use exactly four slides, including the cover:
+1. Neighborhood book swap
+2. When and where
+3. What to bring
+4. How it works
+
+Use editable text and shapes, not pictures of text.
+On the When and where slide, include Date, Place, and Start time. No start time is supplied, so write Not set.
+Keep the supplied details. Do not add a street address, registration link, or cost.
+Save it as book-swap.pptx.
+
+Notes
+Event: Neighborhood book swap
+Date: December 12, 2026
+Place: Community room
+Bring: Up to 3 books you no longer need
+Plan: Put books on tables and choose something to take home
