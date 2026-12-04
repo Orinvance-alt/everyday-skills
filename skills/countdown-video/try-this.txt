@@ -1,0 +1,8 @@
+Use the Remotion skills to make a silent, square countdown clip.
+Show 5, 4, 3, 2, 1 for exactly one second each, then show Go for one second.
+Use a dark navy background, warm white numbers and an orange progress ring.
+Keep all text inside a comfortable safe area. Use 1080 by 1080 pixels at 30 frames per second.
+Preview it, then export countdown.mp4. Check the number changes and the last frame.
+
+After the first export, change only the ring from orange to teal.
+Keep the timing, numbers, layout and background the same. Export countdown-teal.mp4.
