@@ -14,4 +14,7 @@ Small AI tasks with steps and files you can try
 - [Turn notes into a Word checklist](skills/notes-to-word/)  
   Keep the original tasks and timing, including dates you have not set
 
+- [Turn event notes into a PowerPoint with Claude](skills/notes-to-powerpoint/)  
+  Make four editable slides, then check the details against your notes
+
 I share these examples on [X](https://x.com/OrinVance)
