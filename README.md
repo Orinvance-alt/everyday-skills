@@ -17,4 +17,7 @@ Small AI tasks with steps and files you can try
 - [Turn event notes into a PowerPoint with Claude](skills/notes-to-powerpoint/)  
   Make four editable slides, then check the details against your notes
 
+- [Make a countdown video in Codex with Remotion](skills/countdown-video/)  
+  Make a short clip, change one color, and check that its timing stays the same
+
 I share these examples on [X](https://x.com/OrinVance)
