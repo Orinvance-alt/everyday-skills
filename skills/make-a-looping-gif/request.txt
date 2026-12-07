@@ -1,0 +1,1 @@
+Use slack-gif-creator to turn this transparent PNG into a 600 by 600 GIF. Give it a gentle side-to-side wobble lasting 2.4 seconds and make it repeat forever. Keep the whole existing cutout inside the frame. Use a solid background and keep the photo itself unchanged. Show the saved file size and check the frame timings before handing it back.
