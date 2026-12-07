@@ -20,4 +20,7 @@ Small AI tasks with steps and files you can try
 - [Make a countdown video in Codex with Remotion](skills/countdown-video/)  
   Make a short clip, change one color, and check that its timing stays the same
 
+- [Remove a photo background in Codex](skills/remove-photo-background/)  
+  Make a transparent PNG and check the handle hole on light and dark backgrounds
+
 I share these examples on [X](https://x.com/OrinVance)
