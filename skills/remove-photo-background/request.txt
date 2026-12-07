@@ -1,0 +1,5 @@
+Use imagegen to remove the background from this photo and return a transparent PNG. Keep the visible mug, handle, coffee, color, and shape as close to the original as possible. Make the open space inside the handle transparent too. Keep the current framing and do not reconstruct cropped parts.
+
+If you find leftover specks, try one focused follow-up
+
+Keep the mug and coffee unchanged. Remove only the remaining specks inside the handle and just outside the mug. Keep those areas transparent.
