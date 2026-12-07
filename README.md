@@ -23,4 +23,7 @@ Small AI tasks with steps and files you can try
 - [Remove a photo background in Codex](skills/remove-photo-background/)  
   Make a transparent PNG and check the handle hole on light and dark backgrounds
 
+- [Make a looping GIF from a still image](skills/make-a-looping-gif/)  
+  A small cup animation with a request, code and a loop check
+
 I share these examples on [X](https://x.com/OrinVance)
