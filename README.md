@@ -26,4 +26,7 @@ Small AI tasks with steps and files you can try
 - [Make a looping GIF from a still image](skills/make-a-looping-gif/)  
   A small cup animation with a request, code and a loop check
 
+- [Make a phone wallpaper you can recolor](skills/recolor-a-wallpaper/)  
+  Try one pattern in different colors and save a phone-sized PNG
+
 I share these examples on [X](https://x.com/OrinVance)
