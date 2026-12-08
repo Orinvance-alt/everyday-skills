@@ -1,0 +1,9 @@
+Use the algorithmic-art Skill to make a phone wallpaper editor.
+
+Make an abstract pattern with curved bands. Export the wallpaper at 1080 × 2340 pixels, with a quiet area in the top third for my lock-screen clock. Leave text and logos out of the wallpaper.
+
+Start with seed 42. Use a dark blue background, coral bands and soft teal bands. Add color controls, a pattern number labeled Seed, simple sliders, Reset and Download PNG.
+
+Keep the geometry the same when I change only the colors. A new seed should give me a different pattern. Explain which settings I need to keep so I can reproduce a version I like.
+
+Give me a downloadable HTML file. Keep the drawing code inside it and tell me if it loads any library from the internet.
