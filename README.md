@@ -29,4 +29,7 @@ Small AI tasks with steps and files you can try
 - [Make a phone wallpaper you can recolor](skills/recolor-a-wallpaper/)  
   Try one pattern in different colors and save a phone-sized PNG
 
+- [Check an AI transcript before you use it](skills/check-ai-transcript/)  
+  A short practice recording and a way to check names, time and price
+
 I share these examples on [X](https://x.com/OrinVance)
